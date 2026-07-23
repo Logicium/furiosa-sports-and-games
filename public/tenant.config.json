@@ -1,36 +1,201 @@
 {
-  "_note": "This file is overwritten by the Apotome provisioning service during site generation. Edit your live content from /admin.",
+  "_generated": "2026-07-23T21:49:52.893Z",
   "archetype": "vault",
-  "brand": "The Vault Shop",
-  "tagline": "Curated Goods, Crafted with Care",
-  "blurb": "Locally sourced products and artisan finds.",
-  "theme": "earth",
-  "swatch": "default",
-  "variant": "classic",
+  "brand": "Furiosa Sports and Games",
+  "tagline": "Full Service Hobby Shop",
+  "blurb": "Furiosa Sports and Games fuels your competitive spirit with premium gear and engaging games, helping you conquer new challenges and create unforgettable moments of play.",
+  "theme": "ironwood",
+  "swatch": "obsidian",
+  "variant": "extended",
   "contact": {
-    "address": "789 Market St, Trinidad, CO 81082",
-    "phone": "(719) 555-0300",
-    "email": "shop@example.com",
-    "mapEmbedUrl": ""
-  },
-  "hours": [
-    { "day": "Mon–Sat", "open": "10am – 6pm" },
-    { "day": "Sunday", "open": "12pm – 5pm" }
-  ],
-  "photos": {
-    "hero": { "src": "/images/hero.jpg", "alt": "Storefront" },
-    "about": { "src": "/images/about.jpg", "alt": "Products on display" },
-    "storefront": { "src": "/images/storefront.jpg", "alt": "Shop exterior" },
-    "gallery": []
+    "address": "121 East Main Street",
+    "phone": "3035790310",
+    "email": "furiosapaintball@gmail.com",
+    "mapEmbedUrl": "https://www.google.com/maps/place/121+E+Main+St,+Trinidad,+CO+81082/@37.1689982,-104.5077857,17z/data=!3m1!4b1!4m6!3m5!1s0x87111b631aef0837:0xc4a391e695a24d10!8m2!3d37.168994!4d-104.5052108!16s%2Fg%2F11bw3yj1r_?entry=ttu&g_ep=EgoyMDI2MDcyMC4wIKXMDSoASAFQAw%3D%3D"
   },
   "story": {
-    "title": "Our Story",
-    "paragraphs": ["A shop devoted to quality and community."],
-    "facts": []
+    "title": "Furiosa Sports and Games, Southern Colorado's premier hobby shop",
+    "paragraphs": [
+      "Welcome to Furiosa Sports and Games! We're passionate about fuelling your competitive spirit and fostering the joy of play. Our curated selection of gear and games is here to equip you for every challenge, big or small, helping you unleash that fierce \"Furiosa\" drive whether you're hitting the field or conquering a new board.",
+      "At Furiosa Sports and Games, we're all about igniting your competitive spirit and celebrating the pure joy of play. We carefully curate our selection of top-notch gear and thrilling games, ensuring you're perfectly equipped for every challenge, big or small. Whether you're hitting the field or conquering a new board, our mission is to help you unleash that fierce \"Furiosa\" drive within you, making every moment an exciting journey."
+    ],
+    "facts": [
+      {
+        "label": "",
+        "value": ""
+      },
+      {
+        "label": "",
+        "value": ""
+      },
+      {
+        "label": "",
+        "value": ""
+      }
+    ]
   },
-  "featured": [],
-  "categories": [],
-  "testimonials": [],
-  "shopUrl": "",
-  "social": []
+  "testimonials": [
+    {
+      "quote": "Great gaming community here!!!",
+      "author": "Shane VanDerVeen",
+      "source": "Self"
+    },
+    {
+      "quote": "Good selection, knowledgeable staff. Special events are really special.",
+      "author": "Lexi Price",
+      "source": "FB"
+    },
+    {
+      "quote": "lots of cool stuff and friendly people there to play magic with! New and used product there! would definitely recommend!",
+      "author": "Jayson Bowers",
+      "source": "FB"
+    }
+  ],
+  "social": [
+    {
+      "label": "Instagram",
+      "href": ""
+    },
+    {
+      "label": "Facebook",
+      "href": "https://www.facebook.com/FuriosaActive/"
+    }
+  ],
+  "hours": [
+    {
+      "day": "Monday - Tuesday",
+      "open": "Closed"
+    },
+    {
+      "day": "Wednesday - Thursday",
+      "open": "11:00 – 6:00"
+    },
+    {
+      "day": "Fri – Sat",
+      "open": "11:00 – 9:00"
+    },
+    {
+      "day": "Sunday",
+      "open": "12:00 – 6:00"
+    }
+  ],
+  "photos": {
+    "hero": {
+      "src": "/photos/hero.jpg",
+      "alt": "",
+      "caption": ""
+    },
+    "about": {
+      "src": "/photos/about.jpg",
+      "alt": "",
+      "caption": ""
+    },
+    "storefront": {
+      "src": "/photos/storefront.jpg",
+      "alt": "",
+      "caption": ""
+    },
+    "gallery": [
+      {
+        "src": "/photos/gallery-01.jpg",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "src": "/photos/gallery-02.jpg",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "src": "/photos/gallery-03.jpg",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "src": "/photos/gallery-04.jpg",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "src": "/photos/gallery-05.jpg",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "src": "/photos/gallery-06.jpg",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "src": "/photos/gallery-07.jpg",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "src": "/photos/gallery-08.jpg",
+        "alt": "",
+        "caption": ""
+      }
+    ]
+  },
+  "featured": [
+    {
+      "name": "",
+      "price": "",
+      "image": "/photos/product-01.jpg",
+      "blurb": "",
+      "badge": "",
+      "url": "#"
+    },
+    {
+      "name": "",
+      "price": "",
+      "image": "/photos/product-02.jpg",
+      "blurb": "",
+      "badge": "",
+      "url": "#"
+    },
+    {
+      "name": "",
+      "price": "",
+      "image": "/photos/product-03.jpg",
+      "blurb": "",
+      "badge": "",
+      "url": "#"
+    },
+    {
+      "name": "",
+      "price": "",
+      "image": "/photos/product-04.jpg",
+      "blurb": "",
+      "badge": "",
+      "url": "#"
+    }
+  ],
+  "categories": [
+    {
+      "name": "",
+      "image": "/photos/cat-1.jpg",
+      "url": "#",
+      "count": ""
+    },
+    {
+      "name": "",
+      "image": "/photos/cat-2.jpg",
+      "url": "#",
+      "count": ""
+    },
+    {
+      "name": "",
+      "image": "/photos/cat-3.jpg",
+      "url": "#",
+      "count": ""
+    },
+    {
+      "name": "",
+      "image": "/photos/cat-4.jpg",
+      "url": "#",
+      "count": ""
+    }
+  ]
 }
