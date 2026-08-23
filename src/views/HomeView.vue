@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { siteConfig } from '../config/site.config'
-import { VARIANT_PHOTO_COUNT, variantAtLeast } from '@apotome/archetype-shared/themes/tokens'
+import { VARIANT_PHOTO_COUNT, resolveVariant, variantAtLeast } from '@apotome/archetype-shared/themes/tokens'
 import { useSiteContentStore } from '@apotome/archetype-shared/platform/siteContentStore'
+import { useSiteTheme } from '@apotome/archetype-shared/composables/useSiteTheme'
 import HeroSection from '@apotome/archetype-shared/components/sections/HeroSection.vue'
 import AboutSection from '@apotome/archetype-shared/components/sections/AboutSection.vue'
 import CategoriesSection from '../components/sections/CategoriesSection.vue'
@@ -11,8 +12,9 @@ import GallerySection from '@apotome/archetype-shared/components/sections/Galler
 import HoursSection from '@apotome/archetype-shared/components/sections/HoursSection.vue'
 import TestimonialsSection from '@apotome/archetype-shared/components/sections/TestimonialsSection.vue'
 
-const galleryLimit = computed(() => VARIANT_PHOTO_COUNT[siteConfig.variant].gallery)
-const isPortfolio = computed(() => variantAtLeast(siteConfig.variant, 'portfolio'))
+const { variant: liveVariant } = useSiteTheme()
+const galleryLimit = computed(() => VARIANT_PHOTO_COUNT[resolveVariant(liveVariant.value)].gallery)
+const isPortfolio = computed(() => variantAtLeast(liveVariant.value, 'portfolio'))
 const content = useSiteContentStore()
 const reviewItems = computed(() =>
   content.reviewsSource === 'google' && content.googleReviews.length
@@ -28,22 +30,27 @@ const reviewItems = computed(() =>
     :subtitle="siteConfig.blurb"
     :image="siteConfig.photos.hero.src"
     :image-alt="siteConfig.photos.hero.alt"
-    :cta-primary="{ label: 'Shop now', to: '/shop' }"
-    :cta-secondary="{ label: 'Visit us', to: '/visit' }"
+    :images="isPortfolio ? [siteConfig.photos.hero, ...siteConfig.photos.gallery.slice(0, 3)] : []"
+    :cta-primary="{ label: siteConfig.sections.hero.ctaPrimary, to: '/shop' }"
+    :cta-secondary="{ label: siteConfig.sections.hero.ctaSecondary, to: '/visit' }"
     :layout="isPortfolio ? 'stage' : 'split'"
   />
   <CategoriesSection
-    eyebrow="Browse"
+    :eyebrow="siteConfig.sections.categories.eyebrow"
+    :title="siteConfig.sections.categories.title"
+    :count-label="siteConfig.sections.categories.countLabel"
     :categories="siteConfig.categories"
   />
   <ProductsSection
-    eyebrow="Just in"
-    title="A few favorites"
+    :eyebrow="siteConfig.sections.featured.eyebrow"
+    :title="siteConfig.sections.featured.title"
+    :shop-all-label="siteConfig.sections.featured.shopAllLabel"
+    :cta-label="siteConfig.sections.featured.ctaLabel"
     :products="siteConfig.featured.slice(0, isPortfolio ? 4 : 3)"
     :shop-all-url="siteConfig.shopUrl"
   />
   <AboutSection
-    eyebrow="Our shop"
+    :eyebrow="siteConfig.sections.story.eyebrow"
     :title="siteConfig.story.title"
     :paragraphs="siteConfig.story.paragraphs"
     :facts="siteConfig.story.facts"
@@ -52,18 +59,19 @@ const reviewItems = computed(() =>
     reverse
   />
   <GallerySection
-    eyebrow="In the wild"
+    :eyebrow="siteConfig.sections.gallery.eyebrow"
     :photos="siteConfig.photos.gallery"
     :limit="galleryLimit"
     :layout="isPortfolio ? 'masonry' : 'grid'"
   />
   <HoursSection
-    eyebrow="Visit"
-    title="When we’re open"
+    :eyebrow="siteConfig.sections.hours.eyebrow"
+    :title="siteConfig.sections.hours.title"
     :hours="siteConfig.hours"
   />
   <TestimonialsSection
-    eyebrow="Notes from neighbors"
+    :eyebrow="siteConfig.sections.reviews.eyebrow"
+    :title="siteConfig.sections.reviews.title"
     :items="reviewItems"
   />
 </template>
